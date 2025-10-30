@@ -1,8 +1,7 @@
 <script setup lang="ts">
-import PokemonGame from '@/modules/pokemon/pages/PokemonGame.vue';
-
+import PokemonGame from '@pokemon/pages/PokemonGame.vue';
 </script>
 
 <template>
- <PokemonGame/>
+  <PokemonGame />
 </template>

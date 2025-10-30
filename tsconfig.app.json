@@ -14,6 +14,9 @@
     "paths": {
       "@/*": [
         "./src/*"
+      ],
+      "@pokemon/*": [
+        "./src/modules/pokemon/*"
       ]
     },
     "lib": [

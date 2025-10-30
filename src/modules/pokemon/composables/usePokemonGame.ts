@@ -1,7 +1,7 @@
 import { computed, onMounted, ref } from 'vue';
-import { GameStatus, type Pokemon, type PokemonListResponse } from '@/modules/pokemon/interfaces';
 import confetti from 'canvas-confetti';
-import { pokemonApi } from '../api/pokemonApi';
+import { GameStatus, type Pokemon, type PokemonListResponse } from '@pokemon/interfaces';
+import { pokemonApi } from '@pokemon/api/pokemonApi';
 
 export const usePokemonGame = () => {
   const gameStatus = ref<GameStatus>(GameStatus.Playing);

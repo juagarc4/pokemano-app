@@ -43,10 +43,10 @@
 </template>
 
 <script setup lang="ts">
-import PokemonPicture from '@/modules/pokemon/components/PokemonPicture.vue';
-import PokemonOptions from '../components/PokemonOptions.vue';
-import { usePokemonGame } from '../composables/usePokemonGame';
-import { GameStatus } from '../interfaces';
+import PokemonPicture from '@pokemon/components/PokemonPicture.vue';
+import PokemonOptions from '@pokemon/components/PokemonOptions.vue';
+import { usePokemonGame } from '@pokemon/composables/usePokemonGame';
+import { GameStatus } from '@pokemon/interfaces';
 
 const {
   randomPokemon,
