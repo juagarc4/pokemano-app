@@ -1,6 +1,6 @@
 <template>
   <section
-    v-if="isLoading || randomPokemon.id === null"
+    v-if="isLoading || randomPokemon?.id === null"
     class="flex flex-col justify-center items-center w-screen h-screen"
   >
     <h1 class="text-3xl">Wait please</h1>
@@ -15,7 +15,8 @@
     <button
       v-else
       class="capitalize mb-5 bold bg-blue-950 text-white hover:bg-blue-400"
-      @click="getNextRound(5)"
+      data-test-id="btn-new-game"
+      @click="getNextRound(4)"
     >
       Next round
     </button>

@@ -2,6 +2,7 @@
   "extends": "./tsconfig.app.json",
   "include": [
     "src/**/__tests__/*",
+    "tests",
     "env.d.ts"
   ],
   "exclude": [],

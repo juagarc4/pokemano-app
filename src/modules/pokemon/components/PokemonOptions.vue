@@ -6,7 +6,7 @@
       :disabled="blockSelection"
       @click="$emit('selectedOption', id)"
       :class="[
-        'capitalize',
+        'capitalize disabled:shadow-none disabled:bg-gray-100',
         {
           correct: id === correctAnswer && blockSelection,
           incorrect: id !== correctAnswer && blockSelection,
